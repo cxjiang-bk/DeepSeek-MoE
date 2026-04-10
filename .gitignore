@@ -1,0 +1,61 @@
+# ============================================================
+# DeepSeek-MoE Expert Analysis Project
+# ============================================================
+
+# --- Model weights (large files, download separately) ---
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# --- Analysis output (regenerable) ---
+expert_analysis_results/
+expert_analysis_results_std/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.eggs/
+.eggs/
+
+# --- Virtual environments ---
+venv/
+env/
+.env/
+.venv/
+conda_env/
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Misc ---
+*.bak
+*.tmp
+.cache/

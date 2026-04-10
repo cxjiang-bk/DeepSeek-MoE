@@ -1,11 +1,26 @@
-torch>=2.0.1
-tokenizers>=0.14.0
-transformers>=4.36.2
-accelerate
-attrdict
-tqdm
+# ============================================================
+# DeepSeek-MoE Expert Analysis - Dependencies
+# ============================================================
 
-deepspeed
-datasets
-tensorboardX
-peft
+# --- Core (required) ---
+torch>=2.0.1
+transformers>=4.36.2
+tokenizers>=0.14.0
+accelerate
+numpy
+tqdm
+attrdict
+
+# --- Expert Analysis ---
+matplotlib          # visualization (heatmaps, CV plots, architecture diagrams)
+
+# --- Standard Dataset Loading (optional, for --dataset standard) ---
+datasets            # HuggingFace datasets library (fallback when local JSON not available)
+
+# --- Fine-tuning (optional) ---
+# deepspeed
+# peft
+# tensorboardX
+
+# --- Quantization (optional) ---
+# bitsandbytes      # for 4/8-bit quantization loading

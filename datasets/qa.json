@@ -1,0 +1,22 @@
+[
+  {"source": "TriviaQA", "prompt": "In which country is the Taj Mahal located?"},
+  {"source": "TriviaQA", "prompt": "What is the chemical symbol for gold?"},
+  {"source": "TriviaQA", "prompt": "Who wrote the novel '1984'?"},
+  {"source": "TriviaQA", "prompt": "What is the largest planet in our solar system?"},
+  {"source": "TriviaQA", "prompt": "In which year did the Berlin Wall fall?"},
+  {"source": "TriviaQA", "prompt": "What is the capital of Australia?"},
+  {"source": "TriviaQA", "prompt": "Who painted the Mona Lisa?"},
+  {"source": "TriviaQA", "prompt": "What is the boiling point of water in Celsius?"},
+  {"source": "TriviaQA", "prompt": "Which element has the atomic number 1?"},
+  {"source": "TriviaQA", "prompt": "What is the longest river in the world?"},
+  {"source": "TriviaQA", "prompt": "Who discovered penicillin?"},
+  {"source": "TriviaQA", "prompt": "What is the speed of light in meters per second?"},
+  {"source": "TriviaQA", "prompt": "Which planet is known as the Red Planet?"},
+  {"source": "TriviaQA", "prompt": "What is the smallest prime number?"},
+  {"source": "TriviaQA", "prompt": "Who was the first person to walk on the Moon?"},
+  {"source": "TriviaQA", "prompt": "What is the most abundant gas in Earth's atmosphere?"},
+  {"source": "TriviaQA", "prompt": "In which city were the first modern Olympic Games held?"},
+  {"source": "TriviaQA", "prompt": "What is the hardest natural substance on Earth?"},
+  {"source": "TriviaQA", "prompt": "Who developed the theory of general relativity?"},
+  {"source": "TriviaQA", "prompt": "What is the largest ocean on Earth?"}
+]

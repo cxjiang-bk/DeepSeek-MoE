@@ -1,0 +1,22 @@
+[
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'The quick brown fox jumps over the lazy dog.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'Artificial intelligence is transforming the way we live and work.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'The United Nations was founded in 1945 after World War II to promote international cooperation.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'Climate change is one of the most pressing challenges facing humanity today.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'The human genome contains approximately 3 billion base pairs of DNA.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'Renewable energy sources such as solar and wind power are becoming increasingly cost-effective.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'The discovery of antibiotics revolutionized modern medicine in the 20th century.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'Machine learning algorithms can identify patterns in large datasets that humans might miss.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'The Great Wall of China is one of the most impressive architectural feats in human history.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'Quantum computing promises to solve problems that are currently intractable for classical computers.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'The Internet has fundamentally changed how people communicate, shop, and access information.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'Biodiversity loss threatens ecosystem stability and the services that nature provides to humanity.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'Space exploration has expanded our understanding of the universe and our place within it.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'The development of vaccines has saved millions of lives by preventing infectious diseases.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'Electric vehicles are becoming more popular as battery technology improves and costs decrease.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'Deep learning models have achieved remarkable results in computer vision and natural language processing.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'The global economy is increasingly interconnected through trade, finance, and technology.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'Water scarcity affects billions of people worldwide and is expected to worsen with climate change.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'The theory of evolution by natural selection was proposed by Charles Darwin in the 19th century.'"},
+  {"source": "FLORES", "prompt": "Translate the following English text to Chinese: 'Robotics and automation are reshaping manufacturing and logistics industries around the world.'"}
+]
